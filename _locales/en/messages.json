@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Auto Scroll Facebook Reels",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Automatically scroll to the next Facebook Reel when the current video finishes or loops (English & Vietnamese UI supported).",
+    "description": "Extension description"
+  },
+  "statusOn": {
+    "message": "ON",
+    "description": "Auto-scroll enabled status"
+  },
+  "statusOff": {
+    "message": "OFF",
+    "description": "Auto-scroll disabled status"
+  },
+  "toggleAria": {
+    "message": "Toggle Facebook Reels auto-scroll",
+    "description": "Aria label for toggle switch"
+  },
+  "popupNote": {
+    "message": "Automatically advances to the next Reel when the current video ends or loops. Works with both English and Vietnamese Facebook.",
+    "description": "Short helper note in popup"
+  }
+}

@@ -1,11 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "Auto Scroll Facebook Reels",
-  "version": "1.0",
-  "description": "Automatically scroll through Facebook Reels when they finish playing.",
+  "default_locale": "en",
+  "name": "__MSG_extName__",
+  "version": "2.1",
+  "description": "__MSG_extDescription__",
   "permissions": [
     "activeTab",
-    "scripting"
+    "scripting",
+    "storage"
   ],
   "action": {
     "default_popup": "popup.html"
@@ -16,7 +18,8 @@
   "content_scripts": [
     {
       "matches": [
-        "https://www.facebook.com/*"
+        "https://www.facebook.com/*",
+        "https://web.facebook.com/*"
       ],
       "js": [
         "contentScript.js"

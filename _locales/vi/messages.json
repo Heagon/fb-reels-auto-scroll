@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "Auto Scroll Facebook Reels",
+    "description": "Tên tiện ích"
+  },
+  "extDescription": {
+    "message": "Tự động lướt sang Facebook Reel tiếp theo khi video hiện tại kết thúc hoặc lặp lại (hỗ trợ cả giao diện tiếng Anh và tiếng Việt).",
+    "description": "Mô tả tiện ích"
+  },
+  "statusOn": {
+    "message": "Đang BẬT",
+    "description": "Trạng thái đang bật tự động lướt"
+  },
+  "statusOff": {
+    "message": "Đang TẮT",
+    "description": "Trạng thái đang tắt tự động lướt"
+  },
+  "toggleAria": {
+    "message": "Bật hoặc tắt tự động lướt Facebook Reels",
+    "description": "Nhãn trợ năng cho công tắc"
+  },
+  "popupNote": {
+    "message": "Tự động chuyển sang video tiếp theo khi Reel kết thúc hoặc lặp lại. Hỗ trợ cả Facebook tiếng Việt và tiếng Anh.",
+    "description": "Ghi chú ngắn trong popup"
+  }
+}
